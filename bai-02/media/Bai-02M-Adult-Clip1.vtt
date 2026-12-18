@@ -1,0 +1,194 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:02.380
+Mai là nhân viên mới
+ở cửa hàng âm thanh,
+
+2
+00:00:02.720 --> 00:00:04.500
+đang đọc lướt những quy định cần biết,
+
+3
+00:00:04.840 --> 00:00:06.920
+trong đó có ba quy định đổi trả.
+
+4
+00:00:07.400 --> 00:00:10.980
+Đọc thấy xuôi tai, Mai cứ tưởng
+chưa tới 7 ngày là nhận hết.
+
+5
+00:00:11.500 --> 00:00:14.400
+Đúng lúc đó, khách mang
+hộp tai nghe mới mua hôm qua,
+
+6
+00:00:14.720 --> 00:00:17.130
+nhưng đã bóc rách tem tới
+muốn trả lại lấy tiền.
+
+7
+00:00:17.630 --> 00:00:19.870
+Mai khựng lại chưa dám trả lời ngay,
+
+8
+00:00:20.230 --> 00:00:22.350
+xin khách chờ ít phút
+để kiểm tra cho chắc.
+
+9
+00:00:23.270 --> 00:00:25.920
+Mai vào trang NotebookLM.google.com,
+
+10
+00:00:26.340 --> 00:00:28.530
+giao diện hiện tên mới
+là Gemini Notebook.
+
+11
+00:00:29.950 --> 00:00:31.620
+Mai bấm nút + New notebook,
+
+12
+00:00:31.980 --> 00:00:34.050
+nghĩa là tạo một cuốn sổ NotebookLM mới,
+
+13
+00:00:34.370 --> 00:00:36.140
+để chứa riêng tài liệu của một chủ đề.
+
+14
+00:00:37.560 --> 00:00:39.380
+Bảng thêm nguồn hiện đủ các cửa:
+
+15
+00:00:39.820 --> 00:00:42.300
+có file trong máy hay Drive thì tải lên;
+
+16
+00:00:43.720 --> 00:00:46.520
+có link trang web hay
+YouTube thì bỏ vô ô kế bên,
+
+17
+00:00:46.900 --> 00:00:48.040
+hoặc dán chữ trực tiếp.
+
+18
+00:00:49.460 --> 00:00:51.310
+Sẵn ba văn bản quy định của cửa hàng,
+
+19
+00:00:51.670 --> 00:00:53.250
+Mai chọn mục Copied text.
+
+20
+00:00:54.670 --> 00:00:55.960
+Mai dán lần lượt chính sách,
+
+21
+00:00:56.310 --> 00:00:58.930
+quy trình và mẫu phiếu
+vào cuốn sổ NotebookLM này,
+
+22
+00:01:00.350 --> 00:01:01.360
+rồi bấm nút Insert.
+
+23
+00:01:02.340 --> 00:01:03.010
+Khi nạp xong,
+
+24
+00:01:03.970 --> 00:01:07.260
+NotebookLM bám theo ba nguồn tài liệu
+trong cuốn sổ NotebookLM này,
+
+25
+00:01:08.740 --> 00:01:10.400
+kèm số trích dẫn để mình kiểm lại.
+
+26
+00:01:11.550 --> 00:01:15.660
+Ở ô hỏi dưới đáy, Mai hỏi chi tiết
+về trường hợp khách đang muốn đổi hàng.
+
+27
+00:01:17.140 --> 00:01:20.410
+Khách mua tai nghe hôm qua,
+đã bóc hộp, muốn trả lấy tiền.
+
+28
+00:01:21.510 --> 00:01:23.830
+Mình đang hiểu chưa quá
+7 ngày là nhận được.
+
+29
+00:01:24.930 --> 00:01:28.706
+Theo quy định cửa hàng, mình hiểu vậy
+đúng chưa và mình cần làm gì trước?
+
+30
+00:01:30.186 --> 00:01:31.668
+Chỉ rõ kèm số đoạn gốc.
+
+31
+00:01:33.118 --> 00:01:36.808
+NotebookLM trả lời chi tiết,
+giúp cho Mai biết mình cần làm gì.
+
+32
+00:01:38.288 --> 00:01:41.198
+Nếu khách chỉ đổi ý thì hộp đã
+bóc không được hoàn tiền.
+
+33
+00:01:42.568 --> 00:01:43.688
+Nếu khách báo lỗi kỹ thuật
+
+34
+00:01:44.048 --> 00:01:46.608
+thì nhận máy kiểm tra
+tối đa 24 giờ làm việc.
+
+35
+00:01:47.998 --> 00:01:51.758
+Vì vậy bước đầu tiên tại quầy
+là hỏi rõ lý do khách muốn trả.
+
+36
+00:01:53.078 --> 00:01:57.948
+Con số nhỏ ở cuối câu có
+chức năng đưa thẳng về đoạn gốc
+trong tài liệu mình đã nạp vô.
+
+37
+00:01:59.428 --> 00:02:03.478
+Mai bấm vào đó để kiểm tra lại xem
+tài liệu gốc có nói đúng như vậy không.
+
+38
+00:02:09.928 --> 00:02:13.648
+Mai mở ghi chú bên phải,
+tự viết gọn lại quy tắc theo lời mình:
+
+39
+00:02:14.898 --> 00:02:17.948
+gặp hộp đã bóc phải hỏi
+ngay đổi ý hay máy lỗi;
+
+40
+00:02:19.198 --> 00:02:22.318
+báo lỗi thì lập phiếu kiểm tra
+tối đa 24 giờ làm việc.
+
+41
+00:02:23.638 --> 00:02:27.958
+Quay lại quầy, Mai hỏi rõ lý do thì
+khách báo tai nghe bên trái bị rè.
+
+42
+00:02:28.398 --> 00:02:32.398
+Mai tự tin lập phiếu hẹn 24 giờ
+làm việc, khách vui vẻ ký ngay.

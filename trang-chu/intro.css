@@ -1,0 +1,26 @@
+.splash {
+  position:fixed; inset:0; width:100%; max-width:none; height:100%; max-height:none;
+  border:0; margin:0; padding:0; background:transparent; overflow:hidden;
+}
+.splash::backdrop { background:transparent; }
+.scene,.frame,.scene canvas,.rays { position:absolute; inset:0; width:100%; height:100%; }
+.scene,.frame { display:grid; place-items:center; perspective:1300px; overflow:hidden; }
+.scene { background:#040512; color:white; }
+.scene .spark { width:clamp(92px,14vmin,180px); filter:drop-shadow(0 0 28px #6570ffa1); }
+.scene .mark { position:relative; z-index:1; text-align:center; font-weight:700; font-size:clamp(30px,5vw,66px); letter-spacing:-.06em; line-height:1.18; }
+.scene img { display:block; margin:auto; }
+.scene .mark img { margin-bottom:15px; }
+.skip { position:absolute; right:max(18px,4vw); bottom:max(24px,env(safe-area-inset-bottom)); display:flex; align-items:center; gap:8px; padding:11px 16px; font-size:14px; border-radius:36px; border:1px solid #ffffff60; background:#0b0e24ce; color:white; }
+.skip:focus:not(:focus-visible) { outline:none; }
+.scene .beam { position:absolute; width:1.3vw; height:100%; top:0; mix-blend-mode:screen; background:linear-gradient(transparent,currentColor,transparent); box-shadow:0 0 30px currentColor; }
+.flare { position:absolute; width:100%; height:3px; top:50%; background:linear-gradient(90deg,transparent,#5ebfff,white,#c05fff,transparent); box-shadow:0 0 22px #776eff; }
+[data-theme="2"] .scene { color:#222439; background:#fcf8ea; }
+.sheet { position:absolute; width:38vmin; height:50vmin; border:1px solid #967864; border-radius:4px 22px 22px 4px; background:repeating-linear-gradient(#fff 0 24px,#b5d9ff 25px); transform-origin:left center; box-shadow:0 10px 22px #4539223d; }
+.sheet.cover { background:#da5830; color:white; display:grid; place-content:center; gap:14px; text-align:center; font:600 5vmin lora,serif; }
+.sheet img { width:14vmin; filter:brightness(0) invert(1); }
+[data-theme="3"] .scene { background: radial-gradient(ellipse at center,#201956,#070c28 72%); }
+[data-theme="4"] .scene { background: #ffcc25; color:#17162a; }
+.rays { background:radial-gradient(#1113 1px,transparent 1.6px) center/7px 7px,repeating-conic-gradient(#ffcf35 0 9deg,#ffa820 9deg 18deg); }
+.scene .fly { position:absolute; height:min(55vh,68vw); filter:drop-shadow(6px 5px white) drop-shadow(3px 3px #151124); }
+[data-theme="5"] .scene { background:radial-gradient(ellipse at center,#fdfdff 10%,#ebecff 60%,#cef2ff); }
+[data-theme="5"] .frame { background:linear-gradient(125deg,#a5f2ff,#7d80ff,#d59aff); border-radius:50%; width:50vmin; height:50vmin; inset:auto; }
