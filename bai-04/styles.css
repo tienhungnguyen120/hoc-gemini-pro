@@ -1260,6 +1260,14 @@ body.b04-theater-active .b04-theater-topbar {
   margin: 0 auto 4px;
 }
 
+body.b04-theater-active .b04-video-player {
+  width: auto;
+  max-width: 100%;
+  max-height: calc(100dvh - 76px);
+  height: auto;
+  margin: 0 auto;
+}
+
 body.b04-theater-active .b04-sb-canvas {
   max-width: 920px;
   width: 100%;

@@ -692,7 +692,7 @@
       `   - Xác nhận: ${state.checkConfirmed.trim() || "(Chưa điền)"}\n` +
       `   - Chốt cuối trên Google Docs: ${state.checkFinal.trim() || "(Chưa điền)"}\n\n` +
       "3. Thao tác giữ bản sạch trên Google Docs:\n" +
-      "   Mở bản Docs xuất từ Gemini → dùng thanh bên Hỏi Gemini chỉnh trang mẫu → bấm Chèn bản mới → tự xóa nháp cũ & bảng [?] → tự bấm Chia sẻ."
+      "   Mở bản Docs xuất từ Gemini → dùng thanh bên Hỏi Gemini chỉnh trang mẫu → bấm Chấp nhận / Chèn bản mới (Accept all / Insert) → tự xóa nháp cũ & bảng [?] → tự bấm Chia sẻ."
     );
   }
 
@@ -2514,7 +2514,7 @@
           b2bDetailsOpen = Boolean(e.target.open);
         }
       },
-      h("summary", null, "🎬 Clip mở rộng (1:02): Bật/tắt công tắc tổng bảo mật & Nháp lịch nhắc sang Lịch Google ▾"),
+      h("summary", null, `🎬 Clip mở rộng (${clip.durationLabel || "0:53"}): Bật/tắt công tắc tổng bảo mật & Nháp lịch nhắc sang Lịch Google ▾`),
       h(
         "div",
         { style: "margin-top:10px;" },

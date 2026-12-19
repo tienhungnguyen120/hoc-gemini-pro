@@ -42,30 +42,30 @@ window.LESSON_DATA = {
     { id: "the-do-an", shortTitle: "Thẻ Đồ án & Clip phụ" }
   ],
 
-  /* -------------------- VIDEO CHÍNH (189,0s / 3:09 — B04WS-B2-v1.3) -------------------- */
+  /* -------------------- VIDEO CHÍNH (174,2s / 2:54 — B04WS-B2-v1.3 / B4-1.000x) -------------------- */
   clip1Adult: {
-    mp4Ready: false,
-    src: "",
+    mp4Ready: true,
+    src: "media/bai04-main-tro-ly-workspace-adult-720p.mp4",
     poster: "media/poster-main-adult.jpg",
     vtt: "media/subtitles-main-adult.vtt",
-    durationLabel: "3:09",
-    previewNotice: "Xem trước kịch bản 8 cảnh Video chính (3:09) — Bấm Phát thử để xem liền mạch hoặc chạm từng mốc bên dưới",
+    durationLabel: "2:54",
+    previewNotice: "Video chính (2:54 · Giọng miền Nam Ti 2) — Bấm Phát hoặc chạm từng mốc bên dưới để tua nhanh",
     chapters: [
       { label: "0:00 · Cái bẫy nối nhanh", sec: 0, sceneIdx: 0 },
-      { label: "0:21 · 4 khâu giao quyền", sec: 21, sceneIdx: 1 },
+      { label: "0:20 · 4 khâu giao quyền", sec: 20, sceneIdx: 1 },
       { label: "0:41 · Bật công tắc Workspace", sec: 41, sceneIdx: 2 },
-      { label: "1:01 · Gõ lệnh Lượt 1 S–C–Q", sec: 61, sceneIdx: 3 },
-      { label: "1:41 · Giữ [?] & Xuất Docs", sec: 101, sceneIdx: 4 },
-      { label: "2:03 · Mở 2 tệp gốc kiểm mắt", sec: 123, sceneIdx: 5 },
-      { label: "2:25 · Nháp Gmail & Hỏi Gemini", sec: 145, sceneIdx: 6 },
-      { label: "2:57 · Ghi nhớ 4 khâu gọn", sec: 177, sceneIdx: 7 }
+      { label: "0:59 · Gõ lệnh Lượt 1 S–C–Q", sec: 59, sceneIdx: 3 },
+      { label: "1:35 · Giữ [?] & Xuất Docs", sec: 95, sceneIdx: 4 },
+      { label: "1:57 · Mở 2 tệp gốc kiểm mắt", sec: 117, sceneIdx: 5 },
+      { label: "2:15 · Nháp Gmail & Hỏi Gemini", sec: 135, sceneIdx: 6 },
+      { label: "2:45 · Ghi nhớ 4 khâu gọn", sec: 165, sceneIdx: 7 }
     ],
     scenes: [
       {
         idx: 0,
-        durationSec: 21.0,
+        durationSec: 20.0,
         stepLabel: "Cảnh 1 / 8",
-        time: "0:00 – 0:21",
+        time: "0:00 – 0:20",
         headline: "NỐI TRỢ LÝ SAO CHO CHUẨN?",
         imgSrc: "media/illustrations/s01_hook_c7.png",
         imgAlt: "Cái bẫy khi nối Gemini vào Drive và Gmail lúc hai tệp đang ghi lệch ngày 01/11 và 06/11",
@@ -74,9 +74,9 @@ window.LESSON_DATA = {
       },
       {
         idx: 1,
-        durationSec: 20.0,
+        durationSec: 21.0,
         stepLabel: "Cảnh 2 / 8",
-        time: "0:21 – 0:41",
+        time: "0:20 – 0:41",
         headline: "CHIA QUYỀN BỐN KHÂU",
         imgSrc: "media/illustrations/s02_four_stages_card.png",
         imgAlt: "4 khâu giao quyền: Thu thập, Đối chiếu & Nháp giữ [?], AI gợi ý mình quyết định, Mình bấm nút cuối",
@@ -85,9 +85,9 @@ window.LESSON_DATA = {
       },
       {
         idx: 2,
-        durationSec: 20.0,
+        durationSec: 18.0,
         stepLabel: "Cảnh 3 / 8",
-        time: "0:41 – 1:01",
+        time: "0:41 – 0:59",
         headline: "CÀI ĐẶT → ỨNG DỤNG ĐÃ KẾT NỐI",
         imgSrc: "media/illustrations/s03_workspace_toggle_and_inputs.png",
         imgAlt: "Kiểm tra công tắc Google Workspace trong Cài đặt và 3 tài liệu đầu vào 1A, 1B, 1D",
@@ -96,9 +96,9 @@ window.LESSON_DATA = {
       },
       {
         idx: 3,
-        durationSec: 40.0,
+        durationSec: 36.0,
         stepLabel: "Cảnh 4 / 8",
-        time: "1:01 – 1:41",
+        time: "0:59 – 1:35",
         headline: "LƯỢT 1 · GỌI @DRIVE @GMAIL + SƯỜN 6 TRANG",
         imgSrc: "media/illustrations/s04a_type_scq_workspace.png",
         imgAlt: "Đặt câu lệnh Lượt 1 theo khung S - C - Q và dán sườn 6 trang tự phác trước",
@@ -111,7 +111,7 @@ window.LESSON_DATA = {
         idx: 4,
         durationSec: 22.0,
         stepLabel: "Cảnh 5 / 8",
-        time: "1:41 – 2:03",
+        time: "1:35 – 1:57",
         headline: "GIỮ DẤU [?] & XUẤT SANG TÀI LIỆU",
         imgSrc: "media/illustrations/s05_conflict_flagged_export.png",
         imgAlt: "Gemini gom chỗ ghi khác nhau kèm dấu [?] và bấm Chia sẻ và xuất -> Xuất sang Tài liệu",
@@ -120,9 +120,9 @@ window.LESSON_DATA = {
       },
       {
         idx: 5,
-        durationSec: 22.0,
+        durationSec: 18.0,
         stepLabel: "Cảnh 6 / 8",
-        time: "2:03 – 2:25",
+        time: "1:57 – 2:15",
         headline: "MỞ 2 TỆP GỐC TỰ SOI BẰNG MẮT",
         imgSrc: "media/illustrations/s06_verify_two_files_v07.png",
         imgAlt: "Soi song song 2 tệp gốc 1A và 1B phát hiện lệch 01/11 vs 06/11 (ảnh) và 06/11 vs 08/11 (phim)",
@@ -131,9 +131,9 @@ window.LESSON_DATA = {
       },
       {
         idx: 6,
-        durationSec: 32.0,
+        durationSec: 30.0,
         stepLabel: "Cảnh 7 / 8",
-        time: "2:25 – 2:57",
+        time: "2:15 – 2:45",
         headline: "NHÁP GMAIL · HỎI GEMINI DOCS · CHIA SẺ",
         imgSrc: "media/illustrations/s07a_turn2_draft_gmail.png",
         imgAlt: "Lượt 2 Tạo thư nháp trong Gmail và tự bấm Gửi hỏi xác nhận bạn An",
@@ -144,9 +144,9 @@ window.LESSON_DATA = {
       },
       {
         idx: 7,
-        durationSec: 12.0,
+        durationSec: 9.2,
         stepLabel: "Cảnh 8 / 8",
-        time: "2:57 – 3:09",
+        time: "2:45 – 2:54",
         headline: "GHI NHỚ BỐN KHÂU GỌN",
         imgSrc: "media/illustrations/s08_outro_card.png",
         imgAlt: "Sơ đồ 4 khâu giao quyền an toàn ở màn kết Bài 04",
@@ -156,28 +156,28 @@ window.LESSON_DATA = {
     ]
   },
 
-  /* -------------------- CLIP PHỤ B2B (62,0s / 1:02 — B04WS-B2B-v1.3) -------------------- */
+  /* -------------------- CLIP PHỤ B2B (53,4s / 0:53 — B04WS-B2B-v1.3 / B4-1.000x) -------------------- */
   b2bClipAdult: {
     id: "b04-b2b-video",
-    mp4Ready: false,
-    src: "",
+    mp4Ready: true,
+    src: "media/bai04-b2b-cai-dat-lich-adult-720p.mp4",
     poster: "media/poster-b2b-adult.jpg",
     vtt: "media/subtitles-b2b-adult.vtt",
-    badge: "CLIP PHỤ (1:02)",
-    durationLabel: "1:02",
-    previewNotice: "Clip mở rộng (1:02) — Bật/tắt công tắc tổng khi dùng chung máy & Nháp lời nhắc sang Lịch Google",
+    badge: "CLIP PHỤ (0:53)",
+    durationLabel: "0:53",
+    previewNotice: "Clip mở rộng (0:53) — Bật/tắt công tắc tổng khi dùng chung máy & Nháp lời nhắc sang Lịch Google",
     chapters: [
       { label: "0:00 · Công tắc bảo mật", sec: 0, sceneIdx: 0 },
-      { label: "0:20 · Nháp nhắc ngày 04/11", sec: 20, sceneIdx: 1 },
-      { label: "0:36 · Tự chọn giờ & bấm Lưu", sec: 36, sceneIdx: 2 },
-      { label: "0:51 · Đã lưu an toàn", sec: 51, sceneIdx: 3 }
+      { label: "0:18 · Nháp nhắc ngày 04/11", sec: 18, sceneIdx: 1 },
+      { label: "0:30 · Tự chọn giờ & bấm Lưu", sec: 30, sceneIdx: 2 },
+      { label: "0:46 · Đã lưu an toàn", sec: 46, sceneIdx: 3 }
     ],
     scenes: [
       {
         idx: 0,
-        durationSec: 20.0,
+        durationSec: 18.0,
         stepLabel: "Cảnh 1 / 4",
-        time: "0:00 – 0:20",
+        time: "0:00 – 0:18",
         label: "0:00 · Công tắc bảo mật",
         headline: "CÀI ĐẶT → ỨNG DỤNG ĐÃ KẾT NỐI",
         imgSrc: "media/illustrations/b2b_workspace_toggle.png",
@@ -187,10 +187,10 @@ window.LESSON_DATA = {
       },
       {
         idx: 1,
-        durationSec: 16.0,
+        durationSec: 12.0,
         stepLabel: "Cảnh 2 / 4",
-        time: "0:20 – 0:36",
-        label: "0:20 · Nháp nhắc ngày 04/11",
+        time: "0:18 – 0:30",
+        label: "0:18 · Nháp nhắc ngày 04/11",
         headline: "GEMINI NHÁP CHỮ · CHỪA GIỜ TRỐNG",
         imgSrc: "media/illustrations/b2b_gemini_draft_reminder.png",
         imgAlt: "Nhờ Gemini nháp chữ nhắc kiểm bài sớm ngày 04/11 kèm chỗ trống tự chọn giờ",
@@ -199,10 +199,10 @@ window.LESSON_DATA = {
       },
       {
         idx: 2,
-        durationSec: 15.0,
+        durationSec: 16.0,
         stepLabel: "Cảnh 3 / 4",
-        time: "0:36 – 0:51",
-        label: "0:36 · Tự chọn giờ & bấm Lưu",
+        time: "0:30 – 0:46",
+        label: "0:30 · Tự chọn giờ & bấm Lưu",
         headline: "LỊCH GOOGLE (+ TẠO → SỰ KIỆN → LƯU)",
         imgSrc: "media/illustrations/b2b_manual_save_calendar.png",
         imgAlt: "Bấm + Tạo -> Sự kiện trên Lịch Google ngày 04/11, tự chọn giờ phù hợp rồi bấm Lưu",
@@ -212,10 +212,10 @@ window.LESSON_DATA = {
       },
       {
         idx: 3,
-        durationSec: 11.0,
+        durationSec: 7.4,
         stepLabel: "Cảnh 4 / 4",
-        time: "0:51 – 1:02",
-        label: "0:51 · Đã lưu an toàn",
+        time: "0:46 – 0:53",
+        label: "0:46 · Đã lưu an toàn",
         headline: "KIỂM CHỐT TRÊN LỊCH CÁ NHÂN",
         imgSrc: "media/illustrations/b2b_calendar_saved_check.png",
         imgAlt: "Kiểm tra lại mục nhắc việc ngày 04/11 đã lưu xong trên Lịch Google",
@@ -242,7 +242,7 @@ window.LESSON_DATA = {
         noteB: "Dữ liệu chưa chốt được giữ dấu chấm hỏi nổi bật ngay từ bản nháp."
       },
       {
-        label: "2. Thư gửi cả đội",
+        label: "2. Thư hỏi xác nhận (gửi bạn An)",
         valA: "Nguy cơ gửi nhầm lịch cho cả đội",
         noteA: "Không phân biệt nháp với gửi thật nên thông tin lệch có thể bay thẳng đi.",
         valB: "Chỉ mới là thư nháp, cô Minh tự kiểm rồi mới bấm gửi",
